@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\TEMP.LABFIES.038\\Downloads\\projeto L’Amour Beauty\\LAmourBeauty\\LAmourBeauty.API\\LAmourBeauty.API.csproj": {}
+    "C:\\Users\\TEMP.LABFIES.038\\Downloads\\lamour-beauty\\LAmourBeauty.API\\LAmourBeauty.API.csproj": {}
   },
   "projects": {
-    "C:\\Users\\TEMP.LABFIES.038\\Downloads\\projeto L’Amour Beauty\\LAmourBeauty\\LAmourBeauty.API\\LAmourBeauty.API.csproj": {
+    "C:\\Users\\TEMP.LABFIES.038\\Downloads\\lamour-beauty\\LAmourBeauty.API\\LAmourBeauty.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\TEMP.LABFIES.038\\Downloads\\projeto L’Amour Beauty\\LAmourBeauty\\LAmourBeauty.API\\LAmourBeauty.API.csproj",
+        "projectUniqueName": "C:\\Users\\TEMP.LABFIES.038\\Downloads\\lamour-beauty\\LAmourBeauty.API\\LAmourBeauty.API.csproj",
         "projectName": "LAmourBeauty.API",
-        "projectPath": "C:\\Users\\TEMP.LABFIES.038\\Downloads\\projeto L’Amour Beauty\\LAmourBeauty\\LAmourBeauty.API\\LAmourBeauty.API.csproj",
+        "projectPath": "C:\\Users\\TEMP.LABFIES.038\\Downloads\\lamour-beauty\\LAmourBeauty.API\\LAmourBeauty.API.csproj",
         "packagesPath": "C:\\Users\\TEMP.LABFIES.039\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\TEMP.LABFIES.038\\Downloads\\projeto L’Amour Beauty\\LAmourBeauty\\LAmourBeauty.API\\obj\\",
+        "outputPath": "C:\\Users\\TEMP.LABFIES.038\\Downloads\\lamour-beauty\\LAmourBeauty.API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -44,11 +44,35 @@
         "net7.0": {
           "targetAlias": "net7.0",
           "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[7.0.20, )"
+            },
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[7.0.13, )"
             },
             "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[7.0.20, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[7.0.20, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[7.0.20, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
               "target": "Package",
               "version": "[7.0.20, )"
             },

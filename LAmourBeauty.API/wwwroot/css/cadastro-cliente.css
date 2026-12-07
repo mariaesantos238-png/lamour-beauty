@@ -1,0 +1,139 @@
+﻿
+.cadastro-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+    .cadastro-header h2 {
+        font-size: 38px;
+        margin-bottom: 8px;
+        color: #211714;
+    }
+
+    .cadastro-header p {
+        color: #8b7165;
+        font-size: 15px;
+    }
+
+.btn-voltar,
+.btn-cancelar {
+    text-decoration: none;
+    background: #ead8b8;
+    color: #493526;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.formulario-container {
+    background: #fff0c9;
+    padding: 35px;
+    border-radius: 28px;
+    max-width: 850px;
+    margin: 0 auto;
+    box-shadow: 0 5px 20px rgba(120, 83, 43, 0.08);
+}
+
+#formCliente {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+    .campo label {
+        color: #604735;
+        font-weight: bold;
+        font-size: 15px;
+    }
+
+    .campo input,
+    .campo textarea {
+        width: 100%;
+        padding: 15px 18px;
+        border: 1px solid #e5d2b2;
+        border-radius: 16px;
+        background: #fffaf0;
+        color: #493526;
+        font-family: inherit;
+        font-size: 15px;
+        outline: none;
+        box-sizing: border-box;
+    }
+
+        .campo input:focus,
+        .campo textarea:focus {
+            border-color: #b58b45;
+            box-shadow: 0 0 0 3px rgba(181, 139, 69, 0.12);
+        }
+
+    .campo textarea {
+        resize: vertical;
+    }
+
+.campos-duplos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.botoes-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.btn-cancelar {
+    border: none;
+}
+
+#btnSalvar {
+    background: #b58b45;
+    color: #211714;
+    border: none;
+    border-radius: 25px;
+    padding: 14px 28px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    #btnSalvar:hover {
+        background: #9e7436;
+        color: white;
+    }
+
+#mensagem {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    .cadastro-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .campos-duplos {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario-container {
+        padding: 22px;
+    }
+
+    .botoes-formulario {
+        flex-direction: column;
+    }
+}

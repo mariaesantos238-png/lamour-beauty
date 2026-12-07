@@ -1,0 +1,77 @@
+﻿
+.formulario-card {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 35px;
+}
+
+#formFuncionario {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+    .campo label {
+        color: #76564f;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .campo input,
+    .campo select {
+        width: 100%;
+        padding: 14px 16px;
+        border: 1px solid #eadbd6;
+        border-radius: 10px;
+        outline: none;
+        background: #fffdfc;
+        color: #665653;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+        .campo input:focus,
+        .campo select:focus {
+            border-color: #b9877e;
+            box-shadow: 0 0 0 3px rgba(185, 135, 126, 0.12);
+        }
+
+.botoes-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+    .botoes-formulario button {
+        padding: 13px 22px;
+        border: none;
+        border-radius: 9px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+#btnVoltar {
+    background: #f1e8e4;
+    color: #76564f;
+}
+
+#btnSalvar {
+    background: #b9877e;
+    color: white;
+}
+
+#btnVoltar:hover {
+    background: #e8d8d2;
+}
+
+#btnSalvar:hover {
+    background: #9f6e65;
+}

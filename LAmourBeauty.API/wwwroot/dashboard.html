@@ -1,0 +1,83 @@
+﻿
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Amour Beauty | Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <span>LB✦</span>
+                <h1>L'AMOUR</h1>
+                <p>B E A U T Y</p>
+                <small>ESTÉTICA AVANÇADA</small>
+            </div>
+
+            <nav>
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="agenda.html">Agenda</a>
+                <a href="clientes.html">Cliente</a>
+            </nav>
+
+            <button id="btnSair">Sair</button>
+        </aside>
+
+        <main class="main-content">
+
+            <h2 id="saudacao">Olá, Profissional</h2>
+
+            <section class="cards">
+
+                <div class="card">
+                    <h3>Clientes cadastrados</h3>
+                    <div class="card-info">
+                        <span class="icone">♟</span>
+                        <strong id="totalClientes">0</strong>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Agendamentos hoje</h3>
+                    <div class="card-info">
+                        <span class="icone">▦</span>
+                        <strong id="agendamentosHoje">0</strong>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Concluídos</h3>
+                    <div class="card-info">
+                        <span class="icone">✧</span>
+                        <strong id="agendamentosConcluidos">0</strong>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Cancelados</h3>
+                    <div class="card-info">
+                        <span class="icone">◷</span>
+                        <strong id="agendamentosCancelados">0</strong>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="horarios">
+                <h3>Próximos agendamentos</h3>
+                <div id="listaAgendamentos">
+                    <p>Carregando agendamentos...</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

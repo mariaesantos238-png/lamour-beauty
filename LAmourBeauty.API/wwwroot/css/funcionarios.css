@@ -1,0 +1,121 @@
+﻿
+.conteudo {
+    flex: 1;
+    padding: 40px;
+    background: #faf5f2;
+    min-height: 100vh;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.cabecalho h1 {
+    color: #76564f;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.cabecalho p {
+    color: #9b8580;
+}
+
+#btnCadastrar {
+    background: #b9877e;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#btnCadastrar:hover {
+    background: #9f6e65;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(120, 80, 70, 0.07);
+}
+
+.barra-pesquisa {
+    margin-bottom: 20px;
+}
+
+#pesquisaFuncionario {
+    width: 100%;
+    max-width: 400px;
+    padding: 13px 16px;
+    border: 1px solid #eadbd6;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+#pesquisaFuncionario:focus {
+    border-color: #b9877e;
+}
+
+#quantidadeFuncionarios {
+    color: #9b8580;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.tabela-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background: #f8efec;
+}
+
+th {
+    color: #76564f;
+    font-weight: 600;
+    padding: 16px;
+    font-size: 13px;
+}
+
+td {
+    padding: 16px;
+    border-bottom: 1px solid #f1e8e4;
+    color: #665653;
+    font-size: 14px;
+}
+
+.acao {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.acao.editar {
+    background: #f3e5df;
+    color: #805d54;
+}
+
+.acao.status {
+    background: #eee9e5;
+    color: #6d5b55;
+}
+
+.acao:hover {
+    opacity: 0.8;
+}

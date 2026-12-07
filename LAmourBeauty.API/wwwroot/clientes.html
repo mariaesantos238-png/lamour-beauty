@@ -1,0 +1,76 @@
+﻿
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Amour Beauty | Clientes</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/clientes.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <span>LB✦</span>
+                <h1>L'AMOUR</h1>
+                <p>B E A U T Y</p>
+                <small>ESTÉTICA AVANÇADA</small>
+            </div>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="agenda.html">Agenda</a>
+                <a href="clientes.html" class="active">Cliente</a>
+            </nav>
+
+            <button id="btnSair">Sair</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="clientes-header">
+                <h2>Clientes</h2>
+                <button id="btnCadastrar">Cadastrar Cliente</button>
+            </header>
+
+            <div class="pesquisa">
+                <span>⌕</span>
+                <input type="text"
+                       id="pesquisaCliente"
+                       placeholder="Pesquisar por nome ou CPF...">
+            </div>
+
+            <section class="tabela-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Telefone</th>
+                            <th>CPF</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabelaClientes">
+                        <tr>
+                            <td colspan="4">Carregando clientes...</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </section>
+
+            <div class="rodape-tabela">
+                <span id="quantidadeClientes">Carregando clientes...</span>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="js/clientes.js"></script>
+</body>
+</html>

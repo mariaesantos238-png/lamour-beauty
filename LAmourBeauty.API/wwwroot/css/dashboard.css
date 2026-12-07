@@ -1,0 +1,231 @@
+﻿
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #edcec4;
+    min-height: 100vh;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* MENU LATERAL */
+
+.sidebar {
+    width: 185px;
+    min-height: 100vh;
+    background-color: #dfc29f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.logo {
+    text-align: center;
+    color: #b58b43;
+    margin-bottom: 55px;
+}
+
+    .logo span {
+        display: block;
+        font-size: 55px;
+        margin-bottom: 8px;
+    }
+
+    .logo h1 {
+        font-size: 27px;
+        font-weight: normal;
+    }
+
+    .logo p {
+        font-size: 12px;
+        margin-top: 5px;
+    }
+
+    .logo small {
+        display: block;
+        font-size: 8px;
+        margin-top: 10px;
+        letter-spacing: 1px;
+    }
+
+.sidebar nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+    .sidebar nav a {
+        text-decoration: none;
+        color: #17120f;
+        background-color: #f1e4cf;
+        text-align: center;
+        padding: 13px 5px;
+        border-radius: 30px;
+        font-weight: bold;
+        transition: .3s;
+    }
+
+        .sidebar nav a:hover,
+        .sidebar nav a.active {
+            background-color: #f8eddd;
+            transform: scale(1.03);
+        }
+
+#btnSair {
+    margin-top: auto;
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 30px;
+    background-color: #f12e35;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.main-content {
+    flex: 1;
+    padding: 45px 35px;
+}
+
+    .main-content h2 {
+        font-size: 35px;
+        margin-bottom: 35px;
+        color: #17120f;
+    }
+
+/* CARTÕES */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+    gap: 45px 65px;
+    max-width: 850px;
+}
+
+.card {
+    min-height: 150px;
+    background-color: #f0e3cf;
+    border-radius: 30px;
+    padding: 20px;
+}
+
+    .card h3 {
+        text-align: center;
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+.card-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+}
+
+    .card-info strong {
+        font-size: 43px;
+        color: #17120f;
+    }
+
+.icone {
+    font-size: 55px;
+    color: #dfc29f;
+}
+
+/* AGENDAMENTOS */
+
+.horarios {
+    margin-top: 40px;
+    max-width: 850px;
+}
+
+    .horarios h3 {
+        font-size: 24px;
+        margin-bottom: 18px;
+    }
+
+#listaAgendamentos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+    gap: 20px 65px;
+}
+
+.agendamento {
+    display: flex;
+    align-items: center;
+    background-color: #f0e3cf;
+    border-radius: 15px;
+    overflow: hidden;
+    min-height: 70px;
+}
+
+    .agendamento .horario {
+        background-color: #dfc29f;
+        padding: 23px 15px;
+        font-weight: bold;
+    }
+
+    .agendamento .nome {
+        flex: 1;
+        text-align: center;
+        padding: 10px;
+        font-weight: bold;
+    }
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .logo {
+        margin-bottom: 20px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+        .sidebar nav a {
+            flex: 1;
+            min-width: 90px;
+        }
+
+    #btnSair {
+        margin-top: 20px;
+        max-width: 150px;
+    }
+
+    .main-content {
+        padding: 30px 18px;
+    }
+
+    .cards,
+    #listaAgendamentos {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}

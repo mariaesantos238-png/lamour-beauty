@@ -1,0 +1,139 @@
+﻿
+.clientes-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+    .clientes-header h2 {
+        font-size: 42px;
+        margin: 0;
+    }
+
+#btnCadastrar {
+    background-color: #b9873f;
+    color: #17120f;
+    border: none;
+    border-radius: 12px;
+    padding: 18px 25px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+    #btnCadastrar:hover {
+        background-color: #a57430;
+        transform: translateY(-2px);
+    }
+
+.pesquisa {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #f0e3cf;
+    border-radius: 35px;
+    padding: 12px 25px;
+    margin-bottom: 30px;
+}
+
+    .pesquisa span {
+        font-size: 40px;
+        color: #713b20;
+    }
+
+    .pesquisa input {
+        flex: 1;
+        border: none;
+        outline: none;
+        background: transparent;
+        font-size: 20px;
+        font-family: Georgia, serif;
+        color: #333;
+    }
+
+        .pesquisa input::placeholder {
+            color: #999;
+        }
+
+.tabela-container {
+    background-color: #ffdf9e;
+    border-radius: 30px;
+    padding: 20px;
+    overflow-x: auto;
+}
+
+    .tabela-container table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: center;
+        min-width: 600px;
+    }
+
+    .tabela-container th {
+        background-color: #dfc29f;
+        border-radius: 25px;
+        padding: 12px 8px;
+        font-size: 16px;
+    }
+
+    .tabela-container td {
+        padding: 15px 8px;
+        border-bottom: 2px solid #fff0d4;
+        font-size: 16px;
+    }
+
+    .tabela-container tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+.acao {
+    border: none;
+    background: transparent;
+    font-size: 23px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+}
+
+    .acao:hover {
+        transform: scale(1.2);
+    }
+
+.editar {
+    color: #713b20;
+}
+
+.excluir {
+    color: #17120f;
+}
+
+.rodape-tabela {
+    margin-top: 20px;
+    background-color: #b9873f;
+    border-radius: 25px;
+    padding: 12px;
+    font-weight: bold;
+    color: #17120f;
+}
+
+@media (max-width: 768px) {
+    .clientes-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+        .clientes-header h2 {
+            font-size: 32px;
+        }
+
+    .pesquisa input {
+        font-size: 15px;
+    }
+
+    .tabela-container {
+        padding: 12px;
+    }
+}

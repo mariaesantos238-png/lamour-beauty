@@ -1,0 +1,68 @@
+﻿
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Amour Beauty | Agenda</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/agenda.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <span>LB✦</span>
+                <h1>L'AMOUR</h1>
+                <p>B E A U T Y</p>
+                <small>ESTÉTICA AVANÇADA</small>
+            </div>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="agenda.html" class="active">Agenda</a>
+                <a href="clientes.html">Cliente</a>
+            </nav>
+
+            <button id="btnSair">Sair</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="agenda-header">
+                <h2 id="mesAtual">AGENDA</h2>
+                <button id="btnNovoAgendamento">+ Novo agendamento</button>
+            </header>
+
+            <div class="calendario">
+                <div class="dias-semana">
+                    <span>SEG</span>
+                    <span>TER</span>
+                    <span>QUA</span>
+                    <span>QUI</span>
+                    <span>SEX</span>
+                    <span>SAB</span>
+                    <span>DOM</span>
+                </div>
+
+                <div id="diasCalendario" class="dias-calendario">
+                    <!-- Os dias serão criados pelo JavaScript -->
+                </div>
+            </div>
+
+            <h3 class="selecione-cliente">
+                Agendamentos do mês
+            </h3>
+
+            <section id="listaAgenda" class="lista-agenda">
+                <p>Carregando agendamentos...</p>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="js/agenda.js"></script>
+</body>
+</html>

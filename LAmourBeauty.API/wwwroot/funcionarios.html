@@ -1,0 +1,73 @@
+﻿
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funcionários | L'Amour Beauty</title>
+    <link rel="stylesheet" href="css/clientes.css">
+    <link rel="stylesheet" href="css/funcionarios.css">
+</head>
+<body>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>LB</h1>
+                <p>L'Amour Beauty</p>
+            </div>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="agenda.html">Agenda</a>
+                <a href="clientes.html">Clientes</a>
+                <a href="funcionarios.html" class="ativo">Funcionários</a>
+            </nav>
+
+            <button id="btnSair">Sair</button>
+        </aside>
+
+        <main class="conteudo">
+            <header class="cabecalho">
+                <div>
+                    <h1>Funcionários</h1>
+                    <p>Gerencie os profissionais da clínica</p>
+                </div>
+
+                <button id="btnCadastrar">+ Novo funcionário</button>
+            </header>
+
+            <section class="card">
+                <div class="barra-pesquisa">
+                    <input type="text"
+                           id="pesquisaFuncionario"
+                           placeholder="Pesquisar por nome ou e-mail...">
+                </div>
+
+                <p id="quantidadeFuncionarios">Carregando funcionários...</p>
+
+                <div class="tabela-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>E-mail</th>
+                                <th>Perfil</th>
+                                <th>Status</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabelaFuncionarios">
+                            <tr>
+                                <td colspan="5">Carregando...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/funcionarios.js"></script>
+</body>
+</html>

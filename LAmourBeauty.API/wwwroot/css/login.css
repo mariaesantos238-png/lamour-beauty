@@ -1,0 +1,182 @@
+﻿
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    min-height: 100vh;
+    background-color: #edcec4;
+}
+
+.login-container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Lado da fotografia */
+
+.login-image {
+    width: 50%;
+    min-height: 100vh;
+    background-image: url("../img/login-foto.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Lado do formulário */
+
+.login-content {
+    width: 50%;
+    min-height: 100vh;
+    background-color: #edcec4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 35px;
+}
+
+/* Identidade visual */
+
+.brand {
+    text-align: center;
+    color: #b58b43;
+    margin-bottom: 28px;
+}
+
+.brand-symbol {
+    font-family: Georgia, serif;
+    font-size: 76px;
+    font-weight: normal;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+    .brand-symbol span {
+        font-size: 30px;
+        vertical-align: top;
+    }
+
+.brand h1 {
+    font-size: 43px;
+    font-weight: normal;
+    letter-spacing: -2px;
+}
+
+.brand h2 {
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 10px;
+    margin-top: 5px;
+}
+
+.brand p {
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-top: 12px;
+}
+
+/* Formulário */
+
+.login-form {
+    width: 100%;
+    max-width: 365px;
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 20px 10px 12px;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+    .form-group label {
+        display: block;
+        color: #bd8879;
+        font-size: 25px;
+        font-weight: bold;
+        margin: 0 15px 5px;
+    }
+
+    .form-group input {
+        width: 100%;
+        height: 74px;
+        border: none;
+        outline: none;
+        border-radius: 40px;
+        background-color: #dedede;
+        padding: 0 20px;
+        font-size: 16px;
+        font-family: Georgia, serif;
+        color: #555;
+        transition: 0.3s;
+    }
+
+        .form-group input:focus {
+            background-color: #f2e8e5;
+            box-shadow: 0 0 0 2px #bd8879;
+        }
+
+        .form-group input::placeholder {
+            color: #999;
+        }
+
+/* Botão */
+
+.login-form button {
+    display: block;
+    width: 155px;
+    height: 56px;
+    margin: 15px auto 0;
+    border: none;
+    border-radius: 35px;
+    background-color: #c98777;
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    .login-form button:hover {
+        background-color: #ad7062;
+        transform: translateY(-2px);
+    }
+
+.mensagem {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* Adaptação para celular */
+
+@media (max-width: 768px) {
+    .login-container {
+        flex-direction: column;
+    }
+
+    .login-image {
+        width: 100%;
+        min-height: 280px;
+    }
+
+    .login-content {
+        width: 100%;
+        min-height: 600px;
+        padding: 30px 20px;
+    }
+
+    .brand h1 {
+        font-size: 35px;
+    }
+
+    .login-form {
+        max-width: 380px;
+    }
+}
