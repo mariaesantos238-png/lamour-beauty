@@ -1,4 +1,4 @@
-const token = localStorage.getItem("token");
+Ôªøconst token = localStorage.getItem("token");
 const funcionarioSalvo = localStorage.getItem("funcionario");
 
 if (!token || !funcionarioSalvo) {
@@ -26,7 +26,7 @@ async function carregarFuncionarios() {
         });
 
         if (!resposta.ok) {
-            throw new Error("N„o foi possÌvel carregar os funcion·rios. Verifique se vocÍ est· logado como administrador.");
+            throw new Error("N√£o foi poss√≠vel carregar os funcion√°rios. Verifique se voc√™ est√° logado como administrador.");
         }
 
         funcionarios = await resposta.json();
@@ -39,7 +39,7 @@ async function carregarFuncionarios() {
                 <td colspan="5">${erro.message}</td>
             </tr>
         `;
-        quantidadeFuncionarios.textContent = "Erro ao carregar funcion·rios.";
+        quantidadeFuncionarios.textContent = "Erro ao carregar funcion√°rios.";
     }
 }
 
@@ -48,12 +48,12 @@ function renderizarFuncionarios(lista) {
     tabelaFuncionarios.innerHTML = "";
 
     quantidadeFuncionarios.textContent =
-        `${lista.length} funcion·rio(s) encontrado(s)`;
+        `${lista.length} funcionario(s) encontrado(s)`;
 
     if (lista.length === 0) {
         tabelaFuncionarios.innerHTML = `
             <tr>
-                <td colspan="5">Nenhum funcion·rio encontrado.</td>
+                <td colspan="5">Nenhum funcionario encontrado.</td>
             </tr>
         `;
         return;
@@ -76,7 +76,7 @@ function renderizarFuncionarios(lista) {
 
         const acoes = document.createElement("td");
 
-        // Bot„o editar
+        // Bot√£o editar
         const botaoEditar = document.createElement("button");
         botaoEditar.textContent = "Editar";
         botaoEditar.className = "acao editar";
@@ -88,7 +88,7 @@ function renderizarFuncionarios(lista) {
 
         acoes.appendChild(botaoEditar);
 
-        // Bot„o ativar/desativar
+        // Bot√£o ativar/desativar
         const botaoStatus = document.createElement("button");
 
         botaoStatus.textContent = funcionario.ativo
@@ -101,7 +101,7 @@ function renderizarFuncionarios(lista) {
             const acao = funcionario.ativo ? "desativar" : "ativar";
 
             const confirmar = confirm(
-                `Deseja realmente ${acao} o funcion·rio ${funcionario.nome}?`
+                `Deseja realmente ${acao} o funcion√°rio ${funcionario.nome}?`
             );
 
             if (!confirmar) return;
@@ -120,7 +120,7 @@ function renderizarFuncionarios(lista) {
                 const dados = await resposta.text();
 
                 if (!resposta.ok) {
-                    throw new Error(dados || "N„o foi possÌvel alterar o status.");
+                    throw new Error(dados || "N√£o foi poss√≠vel alterar o status.");
                 }
 
                 alert("Status atualizado com sucesso!");

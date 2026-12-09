@@ -1,121 +1,259 @@
 ﻿
+/* CONTEÚDO PRINCIPAL */
+
 .conteudo {
     flex: 1;
-    padding: 40px;
-    background: #faf5f2;
+    padding: 45px 50px;
+    background-color: #f5e6e1;
     min-height: 100vh;
 }
 
+/* CABEÇALHO */
+
 .cabecalho {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
-    margin-bottom: 30px;
+    text-align: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 45px;
+    padding: 10px 5px;
 }
 
-.cabecalho h1 {
-    color: #76564f;
-    font-size: 28px;
-    margin-bottom: 8px;
-}
+    .cabecalho h1 {
+        color: #76564f;
+        font-family: Georgia, serif;
+        font-size: 46px;
+        font-weight: bold;
+        margin: 0 0 10px;
+    }
 
-.cabecalho p {
-    color: #9b8580;
-}
+    .cabecalho p {
+        color: #9b8580;
+        font-size: 16px;
+        margin: 0;
+    }
+
+/* BOTÃO CADASTRAR */
 
 #btnCadastrar {
-    background: #b9877e;
-    color: white;
+    background-color: #b9873f;
+    color: #fffaf0;
     border: none;
-    padding: 13px 22px;
-    border-radius: 10px;
+    padding: 17px 30px;
+    border-radius: 13px;
     cursor: pointer;
-    font-size: 14px;
-    transition: 0.3s;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: bold;
+    transition: .3s;
 }
 
-#btnCadastrar:hover {
-    background: #9f6e65;
-}
+    #btnCadastrar:hover {
+        background-color: #a57430;
+        transform: translateY(-2px);
+    }
+
+/* CARTÃO PRINCIPAL */
 
 .card {
-    background: white;
-    padding: 25px;
-    border-radius: 16px;
-    box-shadow: 0 4px 15px rgba(120, 80, 70, 0.07);
+    max-width: 1150px;
+    margin: 0 auto;
+    background-color: #ffdf9e;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(113, 59, 32, 0.08);
 }
 
+/* PESQUISA */
+
 .barra-pesquisa {
-    margin-bottom: 20px;
+    margin-bottom: 22px;
 }
 
 #pesquisaFuncionario {
     width: 100%;
-    max-width: 400px;
-    padding: 13px 16px;
-    border: 1px solid #eadbd6;
-    border-radius: 10px;
+    max-width: 550px;
+    padding: 17px 22px;
+    border: 2px solid #ead1ad;
+    border-radius: 30px;
     outline: none;
-    font-size: 14px;
+    background-color: #fffaf3;
+    color: #713b20;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    transition: .3s;
 }
 
-#pesquisaFuncionario:focus {
-    border-color: #b9877e;
-}
+    #pesquisaFuncionario:focus {
+        border-color: #b9873f;
+        box-shadow: 0 0 0 3px rgba(185, 135, 63, 0.12);
+    }
+
+/* QUANTIDADE DE FUNCIONÁRIOS */
 
 #quantidadeFuncionarios {
-    color: #9b8580;
-    font-size: 13px;
-    margin-bottom: 18px;
+    max-width: 100%;
+    color: #713b20;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 22px;
 }
+
+/* TABELA */
 
 .tabela-container {
     width: 100%;
     overflow-x: auto;
+    background-color: #ffdf9e;
+    border-radius: 18px;
 }
 
 table {
     width: 100%;
-    border-collapse: collapse;
-    text-align: left;
+    min-width: 750px;
+    border-collapse: separate;
+    border-spacing: 7px 8px;
+    text-align: center;
 }
 
-thead {
-    background: #f8efec;
+thead th {
+    background-color: #dfc29f;
+    color: #713b20;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    padding: 17px 12px;
+    font-size: 16px;
+    border-radius: 20px;
 }
 
-th {
-    color: #76564f;
-    font-weight: 600;
-    padding: 16px;
-    font-size: 13px;
+tbody td {
+    padding: 19px 12px;
+    border-bottom: 2px solid #fff0d4;
+    color: #713b20;
+    font-size: 15px;
+    vertical-align: middle;
 }
 
-td {
-    padding: 16px;
-    border-bottom: 1px solid #f1e8e4;
-    color: #665653;
-    font-size: 14px;
+tbody tr:last-child td {
+    border-bottom: none;
 }
+
+/* BOTÕES DE AÇÃO */
 
 .acao {
     border: none;
-    padding: 8px 12px;
-    border-radius: 7px;
+    padding: 11px 17px;
+    border-radius: 10px;
     cursor: pointer;
-    margin-right: 5px;
+    margin: 3px;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: bold;
+    transition: .3s;
 }
 
-.acao.editar {
-    background: #f3e5df;
-    color: #805d54;
+    .acao.editar {
+        background-color: #b9873f;
+        color: white;
+    }
+
+    .acao.status {
+        background-color: #f5ead9;
+        color: #713b20;
+    }
+
+    .acao:hover {
+        transform: translateY(-2px);
+        opacity: .9;
+    }
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    .conteudo {
+        padding: 25px 15px;
+    }
+
+    .cabecalho {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+        .cabecalho h1 {
+            font-size: 32px;
+        }
+
+    #btnCadastrar {
+        width: 100%;
+    }
+
+    .card {
+        padding: 18px 12px;
+    }
+
+    #pesquisaFuncionario {
+        max-width: 100%;
+        font-size: 15px;
+    }
+
+    .tabela-container {
+        border-radius: 15px;
+    }
 }
 
-.acao.status {
-    background: #eee9e5;
-    color: #6d5b55;
+/* CABEÇALHO DA LISTAGEM DE FUNCIONÁRIOS */
+
+.cabecalho-lista {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 45px;
+    padding: 15px 5px;
+    box-sizing: border-box;
 }
 
-.acao:hover {
-    opacity: 0.8;
-}
+    .cabecalho-lista > div {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .cabecalho-lista h1 {
+        color: #76564f;
+        font-family: Georgia, serif;
+        font-size: 42px;
+        font-weight: bold;
+        margin: 0 0 10px;
+    }
+
+    .cabecalho-lista p {
+        color: #9b8580;
+        font-size: 16px;
+        margin: 0;
+    }
+
+    .cabecalho-lista #btnCadastrar {
+        flex-shrink: 0;
+        white-space: nowrap;
+        background-color: #b9873f;
+        color: #fffaf3;
+        border: none;
+        border-radius: 13px;
+        padding: 17px 28px;
+        font-family: Georgia, serif;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+        .cabecalho-lista #btnCadastrar:hover {
+            background-color: #9f7134;
+            transform: translateY(-2px);
+        }
+
+

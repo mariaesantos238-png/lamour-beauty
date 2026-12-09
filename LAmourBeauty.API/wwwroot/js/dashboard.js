@@ -1,4 +1,4 @@
-
+Ôªø
 const token = localStorage.getItem("token");
 const funcionarioSalvo = localStorage.getItem("funcionario");
 
@@ -14,7 +14,7 @@ const saudacao = document.getElementById("saudacao");
 const listaAgendamentos = document.getElementById("listaAgendamentos");
 
 if (funcionario) {
-    saudacao.textContent = `Ol·, ${funcionario.nome || "Profissional"}`;
+    saudacao.textContent = `Ol√°, ${funcionario.nome || "Profissional"}`;
 }
 
 const cabecalho = {
@@ -28,7 +28,7 @@ async function carregarDashboard() {
         });
 
         if (!resposta.ok) {
-            throw new Error("N„o foi possÌvel carregar o Dashboard.");
+            throw new Error("N√£o foi poss√≠vel carregar o Dashboard.");
         }
 
         const dados = await resposta.json();
@@ -57,7 +57,7 @@ async function carregarAgendamentos() {
         });
 
         if (!resposta.ok) {
-            throw new Error("N„o foi possÌvel carregar os agendamentos.");
+            throw new Error("N√£o foi poss√≠vel carregar os agendamentos.");
         }
 
         const dados = await resposta.json();
@@ -81,7 +81,7 @@ async function carregarAgendamentos() {
 
         if (agendamentosDeHoje.length === 0) {
             listaAgendamentos.innerHTML =
-                "<p>N„o h· agendamentos para hoje.</p>";
+                "<p>N√£o h√° agendamentos para hoje.</p>";
             return;
         }
 
@@ -109,7 +109,7 @@ async function carregarAgendamentos() {
     } catch (erro) {
         console.error("Erro nos agendamentos:", erro);
         listaAgendamentos.innerHTML =
-            "<p>N„o foi possÌvel carregar os agendamentos.</p>";
+            "<p>N√£o foi poss√≠vel carregar os agendamentos.</p>";
     }
 }
 

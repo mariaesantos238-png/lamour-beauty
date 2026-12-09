@@ -52,6 +52,8 @@ formulario.addEventListener("submit", async function (event) {
             "funcionario",
             JSON.stringify(dados.funcionario)
         );
+       
+      
 
         mensagem.textContent = "Login realizado com sucesso!";
         mensagem.style.color = "green";

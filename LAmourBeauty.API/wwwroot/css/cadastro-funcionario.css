@@ -1,8 +1,13 @@
 ﻿
+/* FORMULÁRIO */
+
 .formulario-card {
     max-width: 750px;
     margin: 0 auto;
     padding: 35px;
+    background-color: #ffdf9e;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(113, 59, 32, 0.08);
 }
 
 #formFuncionario {
@@ -19,7 +24,8 @@
 
     .campo label {
         color: #76564f;
-        font-size: 14px;
+        font-family: Georgia, serif;
+        font-size: 15px;
         font-weight: 600;
     }
 
@@ -27,20 +33,23 @@
     .campo select {
         width: 100%;
         padding: 14px 16px;
-        border: 1px solid #eadbd6;
+        border: 2px solid #ead1ad;
         border-radius: 10px;
         outline: none;
-        background: #fffdfc;
-        color: #665653;
-        font-size: 14px;
+        background: #fffaf3;
+        color: #713b20;
+        font-family: Georgia, serif;
+        font-size: 15px;
         box-sizing: border-box;
     }
 
         .campo input:focus,
         .campo select:focus {
-            border-color: #b9877e;
-            box-shadow: 0 0 0 3px rgba(185, 135, 126, 0.12);
+            border-color: #b9873f;
+            box-shadow: 0 0 0 3px rgba(185, 135, 63, 0.12);
         }
+
+/* BOTÕES */
 
 .botoes-formulario {
     display: flex;
@@ -52,9 +61,11 @@
     .botoes-formulario button {
         padding: 13px 22px;
         border: none;
-        border-radius: 9px;
+        border-radius: 10px;
         cursor: pointer;
-        font-size: 14px;
+        font-family: Georgia, serif;
+        font-size: 15px;
+        font-weight: bold;
         transition: 0.3s;
     }
 
@@ -64,14 +75,64 @@
 }
 
 #btnSalvar {
-    background: #b9877e;
+    background: #b9873f;
     color: white;
 }
 
 #btnVoltar:hover {
     background: #e8d8d2;
+    transform: translateY(-2px);
 }
 
 #btnSalvar:hover {
-    background: #9f6e65;
+    background: #a57430;
+    transform: translateY(-2px);
+}
+
+/* CABEÇALHO */
+
+main.conteudo > header.cabecalho {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 45px;
+    padding: 15px 5px;
+    text-align: center;
+}
+
+    main.conteudo > header.cabecalho h1 {
+        color: #76564f;
+        font-family: Georgia, serif;
+        font-size: 42px;
+        font-weight: bold;
+        margin: 0 0 10px;
+    }
+
+    main.conteudo > header.cabecalho p {
+        color: #9b8580;
+        font-family: Georgia, serif;
+        font-size: 16px;
+        margin: 0;
+    }
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    .formulario-card {
+        padding: 22px 16px;
+    }
+
+    main.conteudo > header.cabecalho h1 {
+        font-size: 32px;
+    }
+
+    .botoes-formulario {
+        flex-direction: column;
+    }
+
+        .botoes-formulario button {
+            width: 100%;
+        }
 }

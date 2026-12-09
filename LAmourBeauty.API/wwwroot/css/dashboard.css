@@ -7,7 +7,7 @@
 
 body {
     font-family: Georgia, serif;
-    background-color: #edcec4;
+    background-color: #f5e6e2;
     min-height: 100vh;
 }
 
@@ -19,18 +19,18 @@ body {
 /* MENU LATERAL */
 
 .sidebar {
-    width: 185px;
+    width: 200px;
     min-height: 100vh;
-    background-color: #dfc29f;
+    background-color: #e5c9a9;
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 25px 15px;
+    padding: 30px 18px;
 }
 
 .logo {
     text-align: center;
-    color: #b58b43;
+    color: #a98245;
     margin-bottom: 55px;
 }
 
@@ -61,24 +61,26 @@ body {
     width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 25px;
+    gap: 18px;
 }
 
     .sidebar nav a {
         text-decoration: none;
-        color: #17120f;
-        background-color: #f1e4cf;
+        color: #634b3d;
+        background-color: #f8eee2;
         text-align: center;
-        padding: 13px 5px;
-        border-radius: 30px;
+        padding: 14px 8px;
+        border-radius: 14px;
         font-weight: bold;
         transition: .3s;
     }
 
         .sidebar nav a:hover,
-        .sidebar nav a.active {
-            background-color: #f8eddd;
-            transform: scale(1.03);
+        .sidebar nav a.active,
+        .sidebar nav a.ativo {
+            background-color: #fffaf3;
+            color: #a47a3d;
+            transform: translateY(-2px);
         }
 
 #btnSair {
@@ -86,25 +88,36 @@ body {
     width: 100%;
     padding: 13px;
     border: none;
-    border-radius: 30px;
-    background-color: #f12e35;
+    border-radius: 14px;
+    background-color: #c96f70;
     color: white;
-    font-size: 17px;
+    font-size: 15px;
     font-weight: bold;
     cursor: pointer;
+    transition: .3s;
 }
+
+    #btnSair:hover {
+        background-color: #ad5559;
+    }
 
 /* CONTEÚDO PRINCIPAL */
 
 .main-content {
     flex: 1;
-    padding: 45px 35px;
+    padding: 45px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
     .main-content h2 {
-        font-size: 35px;
+        width: 100%;
+        max-width: 950px;
+        font-size: 34px;
         margin-bottom: 35px;
-        color: #17120f;
+        color: #684b40;
+        text-align: center;
     }
 
 /* CARTÕES */
@@ -112,21 +125,30 @@ body {
 .cards {
     display: grid;
     grid-template-columns: repeat(2, minmax(220px, 1fr));
-    gap: 45px 65px;
+    gap: 25px;
+    width: 100%;
     max-width: 850px;
 }
 
 .card {
-    min-height: 150px;
-    background-color: #f0e3cf;
-    border-radius: 30px;
-    padding: 20px;
+    min-height: 145px;
+    background-color: #fff9f0;
+    border-radius: 22px;
+    padding: 24px;
+    box-shadow: 0 5px 18px rgba(120, 83, 67, 0.08);
+    transition: .3s;
 }
+
+    .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 22px rgba(120, 83, 67, 0.13);
+    }
 
     .card h3 {
         text-align: center;
-        font-size: 24px;
-        margin-bottom: 15px;
+        font-size: 21px;
+        margin-bottom: 18px;
+        color: #76564f;
     }
 
 .card-info {
@@ -137,44 +159,48 @@ body {
 }
 
     .card-info strong {
-        font-size: 43px;
-        color: #17120f;
+        font-size: 42px;
+        color: #4f3931;
     }
 
 .icone {
-    font-size: 55px;
-    color: #dfc29f;
+    font-size: 45px;
+    color: #c5a875;
 }
 
 /* AGENDAMENTOS */
 
 .horarios {
     margin-top: 40px;
+    width: 100%;
     max-width: 850px;
 }
 
     .horarios h3 {
-        font-size: 24px;
-        margin-bottom: 18px;
+        font-size: 23px;
+        margin-bottom: 20px;
+        color: #684b40;
     }
 
 #listaAgendamentos {
     display: grid;
     grid-template-columns: repeat(2, minmax(200px, 1fr));
-    gap: 20px 65px;
+    gap: 18px 25px;
 }
 
 .agendamento {
     display: flex;
     align-items: center;
-    background-color: #f0e3cf;
-    border-radius: 15px;
+    background-color: #fff9f0;
+    border-radius: 14px;
     overflow: hidden;
     min-height: 70px;
+    box-shadow: 0 4px 12px rgba(120, 83, 67, 0.07);
 }
 
     .agendamento .horario {
-        background-color: #dfc29f;
+        background-color: #e8d2b2;
+        color: #684b40;
         padding: 23px 15px;
         font-weight: bold;
     }
@@ -184,6 +210,7 @@ body {
         text-align: center;
         padding: 10px;
         font-weight: bold;
+        color: #684b40;
     }
 
 /* RESPONSIVIDADE */
@@ -223,9 +250,31 @@ body {
         padding: 30px 18px;
     }
 
+        .main-content h2 {
+            font-size: 27px;
+        }
+
     .cards,
     #listaAgendamentos {
         grid-template-columns: 1fr;
         gap: 18px;
     }
 }
+/* PADRONIZAÇÃO DA LOGO DA SIDEBAR */
+
+.sidebar .logo {
+    width: 100%;
+    text-align: center;
+    color: #a98245;
+    margin-bottom: 55px;
+}
+
+    .sidebar .logo h1 {
+        font-size: 27px;
+        font-weight: normal;
+    }
+
+    .sidebar .logo p {
+        font-size: 12px;
+        margin-top: 5px;
+    }

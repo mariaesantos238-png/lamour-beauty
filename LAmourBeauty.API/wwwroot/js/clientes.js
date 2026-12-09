@@ -1,4 +1,4 @@
-
+ï»¿
 const token = localStorage.getItem("token");
 
 if (!token) {
@@ -20,7 +20,7 @@ async function carregarClientes() {
         });
 
         if (!resposta.ok) {
-            throw new Error(dados ||"Não foi possível carregar os clientes.");
+            throw new Error(dados ||"NÃ£o foi possÃ­vel carregar os clientes.");
         }
 
         clientes = await resposta.json();
@@ -61,10 +61,10 @@ function renderizarClientes(lista) {
         nome.textContent = cliente.nome;
 
         const telefone = document.createElement("td");
-        telefone.textContent = cliente.telefone || "Não informado";
+        telefone.textContent = cliente.telefone || "NÃ£o informado";
 
         const cpf = document.createElement("td");
-        cpf.textContent = cliente.cpf || "Não informado";
+        cpf.textContent = cliente.cpf || "NÃ£o informado";
 
         const acoes = document.createElement("td");
 
@@ -102,11 +102,11 @@ function renderizarClientes(lista) {
                     throw new Error(
                         typeof dados === "string"
                             ? dados
-                            : dados.mensagem || "Não foi possível excluir a cliente."
+                            : dados.mensagem || "NÃ£o foi possÃ­vel excluir a cliente."
                     );
                 }
 
-                alert("Cliente excluído com sucesso!");
+                alert("Cliente excluÃ­do com sucesso!");
                 carregarClientes();
 
             } catch (erro) {
